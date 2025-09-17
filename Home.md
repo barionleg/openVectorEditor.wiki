@@ -25,6 +25,9 @@ lokalt: file:///L:/Clones_github/openVectorEditor-gh-pages/openVectorEditor-gh-p
 
 https://barionleg.github.io/MolPaintJS/docs/index.html
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7eb5546a-f94e-4fae-9a02-7248b3558834" />
+
+
 https://www.ipb-halle.de
 
 today (yestarday night) i find my own (on other ₽lanet, eller ba₽лаHетвå₽g, веДь от ворД начинаеться всё ©Лøвар во мн. числе enligt $©ændinaviAn = NØRge, Sverige, bARDANger och kanske mitt SvAlb@rd, jag få se, för att NOK & SEK Ä®₽ mina buffrør, enligt EugeniA, mitt barmåt [farmor], dock hoss oss gäller allt på riktigt, vie mitt barbar [farfar], vilkets exakt barჼ barჼ är jag!) 
