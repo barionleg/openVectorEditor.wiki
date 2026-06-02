@@ -1,5 +1,9 @@
 # [Welcome to the openVectorEditor barionleg wiki!](https://github.com/barionleg/openVectorEditor/wiki)
 
+changed: gh-pages/version/18.1.16/demo.e0e3c0d2.js  & gh-pages/version/18.1.16/demo.e0e3c0d2.js.map  & gh-pages/demo.e0e3c0d2.js  &  gh-pages/demo.e0e3c0d2.js.map
+
+
+
 lokalt: file:///L:/Clones_github/openVectorEditor-gh-pages/openVectorEditor-gh-pages/index.html
 
 https://barionleg.github.io/openVectorEditor/
