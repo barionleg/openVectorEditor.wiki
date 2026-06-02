@@ -5,7 +5,7 @@
 https://barionleg.github.io/MolPaintJS/index.html
 
 
-![image](https://github.com/barionleg/MolPaintJS/assets/102619282/adc62a58-d919-4aa0-b1de-172a7687b2cf)
+<img width="945" height="540" alt="image" src="https://github.com/user-attachments/assets/454137f1-21af-46f5-b325-0408964042db" />
 
 
 ___
