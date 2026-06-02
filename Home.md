@@ -1,28 +1,10 @@
-Skip to content
-Navigation Menu
-barionleg
-openVectorEditor
-
-Type / to search
-Code
-Pull requests
-Actions
-Projects
-Wiki
-Security
-Insights
-Settings
-Editing Home
- 
-Home
-Write
-Preview
-    Edit mode: 
-Markdown
 # [Welcome to the openVectorEditor wiki!](https://github.com/barionleg/openVectorEditor/wiki)
 
 lokalt: file:///L:/Clones_github/openVectorEditor-gh-pages/openVectorEditor-gh-pages/index.html
 
+https://barionleg.github.io/openVectorEditor/
+
+<img width="960" height="538" alt="image" src="https://github.com/user-attachments/assets/8ef2abec-ca04-4b91-8a8a-631a929c2efe" />
 
 
 today (yestarday night) i find my own (on other ₽lanet, eller ba₽лаHетвå₽g, веДь от ворД начинаеться всё ©Лøвар во мн. числе enligt $©ændinaviAn = NØRge, Sverige, bARDANger och kanske mitt SvAlb@rd, jag få se, för att NOK & SEK Ä®₽ mina buffrør, enligt EugeniA, mitt barmåt [farmor], dock hoss oss gäller allt på riktigt, vie mitt barbar [farfar], vilkets exakt barჼ barჼ är jag!) 
