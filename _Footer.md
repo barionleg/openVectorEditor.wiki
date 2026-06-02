@@ -1,0 +1,1 @@
+https://api.github.com/repos/barionleg/openVectorEditor/git/trees/gh-pages
