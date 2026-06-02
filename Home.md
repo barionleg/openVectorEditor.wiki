@@ -1,4 +1,4 @@
-# [Welcome to the openVectorEditor wiki!](https://github.com/barionleg/openVectorEditor/wiki)
+# [Welcome to the openVectorEditor barionleg wiki!](https://github.com/barionleg/openVectorEditor/wiki)
 
 lokalt: file:///L:/Clones_github/openVectorEditor-gh-pages/openVectorEditor-gh-pages/index.html
 
